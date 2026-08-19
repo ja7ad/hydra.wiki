@@ -8,6 +8,7 @@ Hydra requests three main permissions on macOS:
 - **Login Item** (Recommended for auto-startup)
 
 <img width="383" height="169" alt="2026-08-19_13-30-57" src="https://github.com/user-attachments/assets/9cab5233-6538-4f2b-9b41-cf4eba36784f" />
+
 <img width="645" height="615" alt="2026-08-19_13-31-22" src="https://github.com/user-attachments/assets/2cfb25f5-dc99-487f-8429-d11c6ddfd943" />
 
 
