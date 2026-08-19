@@ -1,5 +1,3 @@
-# macOS Permissions Guide for Hydra
-
 This guide explains the permissions that Hydra requires and how to grant them on macOS. Each permission has a specific purpose and can be managed through System Settings.
 
 ## Overview
