@@ -1,3 +1,0 @@
-# For contributors
-
-Edit extensions/chrome/*, never extensions/safari/Resources/* — the latter is regenerated from the Chrome sources by scripts/sync-extension-resources.sh safari on every build, and CI fails if the committed tree does not match what that script produces. The Safari manifest (extensions/safari/manifest.json) and SafariWebExtensionHandler.swift are Safari's own and are edited in place
