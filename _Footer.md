@@ -1,0 +1,3 @@
+**Hydra Download Manager**: [Website](https://hydra.javad.dev) · [GitHub](https://github.com/ja7ad/hydra) · [Releases](https://github.com/ja7ad/hydra/releases) · [Changelog](https://github.com/ja7ad/hydra/blob/main/CHANGELOG.md) · [Issues](https://github.com/ja7ad/hydra/issues)
+
+Something on this page wrong or out of date? [Open an issue](https://github.com/ja7ad/hydra/issues/new/choose) and link to the page. · Licensed under [GPL-3.0-or-later](https://github.com/ja7ad/hydra/blob/main/LICENSE), with MIT/Apache-2.0 for the library crates ([details](https://github.com/ja7ad/hydra/blob/main/LICENSING.md)).
