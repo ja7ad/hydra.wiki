@@ -9,6 +9,7 @@
 - [[macOS Permissions|macOS-Permissions-Guide-for-Hydra]]
 - [[Safari Extension|Safari-Extension-(Developer-Mode)]]
 - [[FFmpeg Integration|Hydra-ffmpeg-integration]]
+- [[Youtube Downloader|Youtube-downloader-plugin]]
 
 **Browser extensions**
 - [Chrome Web Store](https://chromewebstore.google.com/detail/hydra-download-manager-in/oieelfilllghmbnhofajpgpmmilfihmo)
