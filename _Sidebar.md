@@ -10,6 +10,7 @@
 - [[Safari Extension|Safari-Extension-(Developer-Mode)]]
 - [[FFmpeg Integration|Hydra-ffmpeg-integration]]
 - [[Youtube Downloader|Youtube-downloader-plugin]]
+- [[Writing, building, and signing Hydra plugins|Writing,-building,-and-signing-Hydra-plugins]]
 
 **Browser extensions**
 - [Chrome Web Store](https://chromewebstore.google.com/detail/hydra-download-manager-in/oieelfilllghmbnhofajpgpmmilfihmo)
