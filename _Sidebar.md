@@ -3,10 +3,10 @@
 **Get started**
 - [Download](https://github.com/ja7ad/hydra/releases/latest)
 - [Installation](https://github.com/ja7ad/hydra#installation)
-- [CLI usage](https://github.com/ja7ad/hydra#usage)
 
 **Guides**
-- [[macOS Permissions|macOS-Permissions-Guide-for-Hydra]]
+- [[Hydra CLI Guide|Hydra-CLI-Guide]]
+- [[MacOS Permissions|macOS-Permissions-Guide-for-Hydra]]
 - [[Safari Extension|Safari-Extension-(Developer-Mode)]]
 - [[FFmpeg Integration|Hydra-ffmpeg-integration]]
 - [[Youtube Downloader|Youtube-downloader-plugin]]
